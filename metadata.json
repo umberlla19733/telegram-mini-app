@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Wealth",
+  "description": "Premium Telegram Mini App for cryptocurrency portfolio management, blockchain-verified deposits, daily performance analytics, and secure withdrawals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
